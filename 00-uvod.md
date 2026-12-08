@@ -8,7 +8,7 @@ Komentár vykladá znenie zákona účinné od **1. 1. 2025**, ktoré je podľa 
 
 ## Základné údaje
 
-- **Číslo:** 272/2016 Z. z., **Názov:** zákon o dôveryhodných službách pre elektronické transakcie na vnútornom trhu a o zmene a doplnení niektorých zákonov (zákon o dôveryhodných službách), **Prijatý:** 20. septembra 2016, **Účinnosť:** dňom vyhlásenia, s výnimkou ustanovenia podľa Čl. VI ods. 1 (1. marca 2017)
+- **Číslo:** 272/2016 Z. z., **Názov:** zákon o dôveryhodných službách pre elektronické transakcie na vnútornom trhu a o zmene a doplnení niektorých zákonov (zákon o dôveryhodných službách), **Prijatý:** 20. septembra 2016, **Účinnosť:** dňom vyhlásenia, s výnimkou § 60d zákona o e-Governmente vloženého Čl. V bodom 9, ktorý nadobudol účinnosť 1. marca 2017 (Čl. VI ods. 1)
 - **Konsolidované znenie účinné od:** 1. 1. 2025
 - **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2016/272/20250101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2016/272/ZZ_2016_272_20250101.pdf)
 - **Súvisiaci akt EÚ:** nariadenie Európskeho parlamentu a Rady (EÚ) č. 910/2014 z 23. júla 2014 o elektronickej identifikácii a dôveryhodných službách pre elektronické transakcie na vnútornom trhu a o zrušení smernice 1999/93/ES v platnom znení
