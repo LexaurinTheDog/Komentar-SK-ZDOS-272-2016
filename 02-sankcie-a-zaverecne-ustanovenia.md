@@ -180,6 +180,13 @@ Výkladovo treba upozorniť, že vo všetkých sankčných odsekoch (ods. 1 až 
 
 Príklad: Kvalifikovaný poskytovateľ – právnická osoba s celosvetovým ročným obratom 800 mil. eur – nepredloží úradu výslednú správu o posúdení zhody do troch pracovných dní (ods. 8 písm. c). Horná hranica pokuty je 8 mil. eur (1 % obratu prevyšuje 5 mil. eur); ak sa porušenie zopakuje do roka od právoplatnosti rozhodnutia, horná hranica sa zdvojnásobí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/23/2022](https://obcan.justice.sk/content/public/item/2d46a637-8e51-49db-a6b7-b40083fa4f99) — 28. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Svk-23-2022.md)
+  > „Najvyšší správny súd v prvom rade poukazuje na to, že konanie vo veci uloženia pokuty za správny delikt podľa § 14 ods. 3 zákona č. 272/ 2016 Z. z., ktorého sa dopustí orgán verejnej moci tým, že odmietne prijať kvalifikovaný elektronický podpis alebo kvalifikovanú elektronickú pečať vo formáte, ktorý je v súlade s prílohou vykonávacieho aktu Komisie vydaného podľa článku 27 ods. 5 a článku 37 ods. 5 nariadenia (EÚ) č. 910/2014, nie je konaním návrhovým, nakoľko takáto možnosť z predmetného ustanovenia a ani zákona č. 272/2016 Z. z. ako celku nevyplýva (porovnaj napríklad § 68 v spojení s § 72 písm. d/ zákona č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov).“
+- *NSS SR* [10Asan/11/2021](https://obcan.justice.sk/content/public/item/dc4cff8f-5e02-4aa1-be24-86ab7b097da4) — 28. 6. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-10Asan-11-2021.md)
+  > „Kasačný súd poukazuje na § 14 ods. 3 zákona č. 272/2016 Z.z., ktorý je lex specialis oproti Správnemu poriadku, v ktorom je jasne vymedzený okruh účastníkov administratívneho konania, a teda môže ním byť iba orgán verejnej moci. Z dôvodu, že zákon č. 272/2016 Z.z. je lex specialis, nie je možné aplikovať na určenie okruhu účastníkov administratívneho konania všeobecný predpis o správnom konaní tak, ako to namieta sťažovateľ.“
+
 ### § 16 — Splnomocňovacie ustanovenie
 
 **Znenie predpisu:**
@@ -241,6 +248,12 @@ Ustanovenie § 17 obsahuje **spoločné ustanovenia** troch druhov: procesné, t
 **Odsek 3** zavádza **funkčnú rovnocennosť** elektronického osvedčenia atribútov a mandátneho certifikátu (§ 8). Ak sa vyžaduje mandátny certifikát, splní túto požiadavku aj elektronické osvedčenie atribútov, ktoré obsahuje aspoň a) hash certifikátu kvalifikovaného elektronického podpisu mandatára (čím sa osvedčenie technicky spája s konkrétnym podpisovým certifikátom), b) identifikačné údaje mandanta – len pri oprávnení konať za iného podľa § 8 ods. 2 písm. a), c) označenie oprávnenia podľa zoznamu oprávnení (§ 9 ods. 2 písm. a) a d) identitu vydavateľa vrátane údajov osoby, ktorá oprávnenie určuje interným predpisom alebo písomným poverením. Mandatár tak môže používať bežný kvalifikovaný podpis a oprávnenie preukazovať samostatným osvedčením, napríklad z európskej peňaženky.
 
 Príklad: Starší predpis vyžaduje „zaručený elektronický podpis“ na podaní. Podľa ods. 2 písm. a) sa vyžaduje kvalifikovaný elektronický podpis; podanie podpísané len zdokonaleným podpisom bez kvalifikovaného certifikátu túto požiadavku nespĺňa.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/23/2022](https://obcan.justice.sk/content/public/item/2d46a637-8e51-49db-a6b7-b40083fa4f99) — 28. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Svk-23-2022.md)
+  > „Zákon č. 272/2016 Z. z. je osobitným právnym predpisom upravujúcim podmienky poskytovania dôveryhodných služieb, povinnosti poskytovateľov dôveryhodných služieb, pôsobnosť NBÚ v oblasti dôveryhodných služieb a sankcie za porušenie povinností podľa tohto zákona a nariadenia č. 910/2014 (§ 1 zákona). Podľa § 17 zákona č. 272/2016 Z. z. sa na konanie podľa tohto zákona vzťahuje správny poriadok ako všeobecný predpis o správnom konaní, pokiaľ tento zákon neustanovuje inak. Ustanovenie § 14 zákona č. 272/2016 Z. z. vymedzuje okruh účastníkov konania o správnom delikte, ktorým môže byť iba orgán verejnej moci, resp. poskytovateľ dôveryhodných služieb.“
+  *Poznámka:* Ide o pasáž z uznesenia Ústavného súdu SR, ktorú najvyšší správny súd v rozsudku citoval a z ktorej záverov vychádzal.
 
 ### § 18 — Prechodné ustanovenia
 
